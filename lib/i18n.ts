@@ -13,6 +13,10 @@ const messages: Record<Locale, Record<string, string>> = {
   fr: {
     // Nav & Header
     home: "Accueil",
+    politics: "Politique",
+    tech: "Tech",
+    sport: "Sport",
+    economy: "Économie",
     premium: "Premium",
     signIn: "Connexion",
     signOut: "Déconnexion",
@@ -42,6 +46,10 @@ const messages: Record<Locale, Record<string, string>> = {
   ar: {
     // Nav & Header
     home: "الرئيسية",
+    politics: "سياسة",
+    tech: "تقنية",
+    sport: "رياضة",
+    economy: "اقتصاد",
     premium: "بريميوم",
     signIn: "تسجيل الدخول",
     signOut: "تسجيل الخروج",
@@ -71,6 +79,10 @@ const messages: Record<Locale, Record<string, string>> = {
   en: {
     // Nav & Header
     home: "Home",
+    politics: "Politics",
+    tech: "Tech",
+    sport: "Sport",
+    economy: "Economy",
     premium: "Premium",
     signIn: "Sign in",
     signOut: "Sign out",
