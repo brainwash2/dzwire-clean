@@ -39,12 +39,12 @@ export default function ArticleCard({ article, locale, variant }: Props) {
             >
               {article.source}
             </span>
-            <h2
+            <h1
               className="font-black text-xl sm:text-2xl leading-tight line-clamp-3 mb-2"
               style={{ color: "var(--text-primary)" }}
             >
               {title}
-            </h2>
+            </h1>
             <p className="text-sm" style={{ color: "var(--text-secondary)" }}>
               {date}
             </p>
