@@ -64,6 +64,10 @@ export default async function HomePage({ params }: Props) {
       <TrendingBar locale={locale} weather={weather} holidays={holidays} digest={digestText} />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h1 className="sr-only">
+          {locale === "ar" ? "أخبار الجزائر" : locale === "en" ? "Algerian News" : "Actualités algériennes"}
+        </h1>
+
         {heroArticles.length > 0 && (
           <section className="mb-12">
             <HeroCarousel articles={heroArticles} locale={locale} />

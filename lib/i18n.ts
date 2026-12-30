@@ -171,7 +171,7 @@ export function getText(
 export function formatDate(date: string | Date, locale: Locale): string {
   return new Date(date).toLocaleDateString(
     locale === "ar" ? "ar-DZ" : locale === "en" ? "en-GB" : "fr-DZ",
-    { year: "numeric", month: "long", day: "numeric" }
+    { year: "numeric", month: "long", day: "numeric", timeZone: "Africa/Algiers" }
   );
 }
 
