@@ -15,6 +15,7 @@ function formatHolidayDate(dateStr: string, locale: Locale): string {
   return date.toLocaleDateString(localeStr, {
     month: "short",
     day: "numeric",
+    timeZone: "Africa/Algiers",
   });
 }
 
